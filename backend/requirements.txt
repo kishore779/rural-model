@@ -1,0 +1,6 @@
+openai-whisper
+pyaudio
+numpy
+fastapi
+uvicorn
+python-multipart
